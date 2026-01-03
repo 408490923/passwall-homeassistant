@@ -1,0 +1,11 @@
+turn_on:
+  description: 开启 Passwall
+  fields: {}
+
+turn_off:
+  description: 关闭 Passwall
+  fields: {}
+
+toggle:
+  description: 切换 Passwall 状态
+  fields: {}

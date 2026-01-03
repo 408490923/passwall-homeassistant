@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "配置 OpenWRT Passwall",
+        "description": "请输入您的 OpenWRT 路由器信息以连接 Passwall 插件。",
+        "data": {
+          "host": "路由器地址",
+          "username": "用户名",
+          "password": "密码",
+          "port": "SSH 端口"
+        }
+      }
+    },
+    "error": {
+      "unknown": "未知错误",
+      "cannot_connect": "无法连接到路由器",
+      "invalid_auth": "认证失败，请检查用户名和密码"
+    }
+  },
+  "title": "OpenWRT Passwall"
+}

@@ -1,0 +1,12 @@
+{
+  "domain": "openwrt_passwall",
+  "name": "OpenWRT Passwall",
+  "version": "1.0.0",
+  "documentation": "https://github.com/yourusername/openwrt-passwall-ha",
+  "issue_tracker": "https://github.com/yourusername/openwrt-passwall-ha/issues",
+  "codeowners": ["@yourusername"],
+  "config_flow": true,
+  "requirements": ["asyncssh>=2.14.0"],
+  "iot_class": "local_polling",
+  "integration_type": "device"
+}
